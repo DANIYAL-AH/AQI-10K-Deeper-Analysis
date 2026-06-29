@@ -1,0 +1,85 @@
+# ============================================================
+#  .gitignore — Global Air Quality IDS Project
+# ============================================================
+
+# --------------------------
+# Data Files (keep out of Git — too large / sensitive)
+# --------------------------
+*.csv
+*.xlsx
+*.json
+data/
+datasets/
+
+# --------------------------
+# Model Artifacts
+# --------------------------
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.model
+models/
+
+# --------------------------
+# Generated Visualizations
+# --------------------------
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+figures/
+outputs/
+
+# --------------------------
+# Jupyter Notebook Checkpoints
+# --------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --------------------------
+# Python Cache
+# --------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# --------------------------
+# Virtual Environments
+# --------------------------
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# --------------------------
+# Google Colab / Drive
+# --------------------------
+# Don't commit drive-mounted paths or Colab config
+.config/
+drive/
+
+# --------------------------
+# OS Files
+# --------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --------------------------
+# IDE / Editor
+# --------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --------------------------
+# Logs & Temp
+# --------------------------
+*.log
+*.tmp
+*.bak
