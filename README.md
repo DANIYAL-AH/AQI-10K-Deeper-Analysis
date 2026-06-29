@@ -1,10 +1,10 @@
-# 🌍 Global Air Quality — Exploratory Data Science Project
+#  Global Air Quality — Exploratory Data Science Project
 
 A comprehensive end-to-end data science project on a global air quality dataset (10,000 records), covering the full pipeline from raw data ingestion to model interpretation. Developed as part of an Introduction to Data Science course.
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project analyzes global air quality data to understand pollution patterns, build predictive models for AQI (Air Quality Index) category classification, and derive actionable environmental insights.
 
@@ -14,7 +14,7 @@ This project analyzes global air quality data to understand pollution patterns, 
 
 ---
 
-## 🧪 Features & Columns
+##  Features & Columns
 
 | Type | Columns |
 |------|---------|
@@ -25,7 +25,7 @@ This project analyzes global air quality data to understand pollution patterns, 
 
 ---
 
-## 🔄 Project Pipeline
+##  Project Pipeline
 
 The notebook is organized into the following phases:
 
@@ -46,7 +46,7 @@ The notebook is organized into the following phases:
 
 ---
 
-## 📊 Visualizations Generated (30+ Figures)
+##  Visualizations Generated (30+ Figures)
 
 | # | File | Description |
 |---|------|-------------|
@@ -65,7 +65,7 @@ The notebook is organized into the following phases:
 
 ---
 
-## 🤖 Models Used
+##  Models Used
 
 | Model | Notes |
 |-------|-------|
@@ -80,7 +80,7 @@ The notebook is organized into the following phases:
 
 ---
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 | Tool | Purpose |
 |------|---------|
@@ -94,7 +94,7 @@ The notebook is organized into the following phases:
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 1. Open the notebook in **Google Colab**
 2. Mount your Google Drive when prompted
@@ -105,7 +105,7 @@ The notebook is organized into the following phases:
 
 ---
 
-## ⚠️ Known Limitations
+##  Known Limitations
 
 - **Zero missing values** — unusual for real sensor data; likely synthetic/pre-cleaned dataset
 - **Target leakage** — `AQI_Category` is mathematically derived from pollutant values, inflating model accuracy
@@ -114,18 +114,24 @@ The notebook is organized into the following phases:
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
-├── Another_copy_of_ids_project.ipynb   # Main analysis notebook
+├── AQI 10K Analysis with python.ipynb  # Main analysis notebook
 ├── README.md                           # Project documentation
-├── requirements.txt                    # Python dependencies
-└── .gitignore                          # Files to exclude from Git
+├── Requirements.txt                    # Python dependencies
+├── .gitignore                          # Files to exclude from Git
+├── Summary Report                      # Futher folder 
+├── global_air_quality_data_10000.csv   # Dataset of 10K Rows
+└── Complete Report.pdf                 # Deeper Analysis Report
+
+
 ```
 
 ---
 
-## 👤 Author
+##  Author
 
+Daniyal Ah.
 Introduction to Data Science — Course Project  
 Notebook developed and analyzed in Google Colab
